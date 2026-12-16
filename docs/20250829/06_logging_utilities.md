@@ -22,7 +22,7 @@ gepa/
 
 ### 1.1 ExperimentTracker Class
 
-**File**: `/home/home/p/g/n/gepa_ex/gepa/src/gepa/logging/experiment_tracker.py`
+**File**: `../gepa_ex/gepa/src/gepa/logging/experiment_tracker.py`
 
 The `ExperimentTracker` provides unified experiment tracking supporting both wandb and MLflow backends, allowing users to track metrics, parameters, and progress across optimization runs.
 
@@ -108,7 +108,7 @@ Factory function that simplifies creation of experiment trackers with sensible d
 
 ### 2.1 Logger Protocol
 
-**File**: `/home/home/p/g/n/gepa_ex/gepa/src/gepa/logging/logger.py`
+**File**: `../gepa_ex/gepa/src/gepa/logging/logger.py`
 
 ```python
 class LoggerProtocol(Protocol):
@@ -202,7 +202,7 @@ logger.log("This goes to both files")  # Writes to both stdout and stderr files
 
 ### 2.4 Logging Utilities
 
-**File**: `/home/home/p/g/n/gepa_ex/gepa/src/gepa/logging/utils.py`
+**File**: `../gepa_ex/gepa/src/gepa/logging/utils.py`
 
 #### log_detailed_metrics_after_discovering_new_program()
 
@@ -256,7 +256,7 @@ Called from `GEPAEngine._run_full_eval_and_add()` after:
 
 ## 3. Stop Conditions System
 
-**File**: `/home/home/p/g/n/gepa_ex/gepa/src/gepa/utils/stop_condition.py`
+**File**: `../gepa_ex/gepa/src/gepa/utils/stop_condition.py`
 
 The stop conditions system provides flexible, composable mechanisms for gracefully terminating optimization runs.
 
@@ -459,7 +459,7 @@ class CompositeStopper(StopperProtocol):
 
 ### 4.1 Engine Integration
 
-**File**: `/home/home/p/g/n/gepa_ex/gepa/src/gepa/core/engine.py`
+**File**: `../gepa_ex/gepa/src/gepa/core/engine.py`
 
 The `GEPAEngine` integrates logging and stop conditions throughout the optimization loop:
 
@@ -542,7 +542,7 @@ def run(self) -> GEPAState:
 
 ### 4.2 API Integration
 
-**File**: `/home/home/p/g/n/gepa_ex/gepa/src/gepa/api.py`
+**File**: `../gepa_ex/gepa/src/gepa/api.py`
 
 The `optimize()` function sets up the complete logging and stopping infrastructure:
 

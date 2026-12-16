@@ -21,7 +21,7 @@ Adapters serve three critical functions in GEPA:
 
 ## The GEPAAdapter Protocol
 
-Located in `/home/home/p/g/n/gepa_ex/gepa/src/gepa/core/adapter.py`
+Located in `../gepa_ex/gepa/src/gepa/core/adapter.py`
 
 ### Type Parameters
 
@@ -122,7 +122,7 @@ def propose_new_texts(
 
 ### 1. DefaultAdapter
 
-**Location**: `/home/home/p/g/n/gepa_ex/gepa/src/gepa/adapters/default_adapter/default_adapter.py`
+**Location**: `../gepa_ex/gepa/src/gepa/adapters/default_adapter/default_adapter.py`
 
 **Purpose**: Simple single-instruction optimization using LLM API calls.
 
@@ -186,7 +186,7 @@ def __init__(
 
 ### 2. DspyAdapter
 
-**Location**: `/home/home/p/g/n/gepa_ex/gepa/src/gepa/adapters/dspy_adapter/dspy_adapter.py`
+**Location**: `../gepa_ex/gepa/src/gepa/adapters/dspy_adapter/dspy_adapter.py`
 
 **Purpose**: Optimize DSPy program component instructions (per-predictor optimization).
 
@@ -278,7 +278,7 @@ When `capture_traces=False`:
 
 ### 3. DspyFullProgramAdapter
 
-**Location**: `/home/home/p/g/n/gepa_ex/gepa/src/gepa/adapters/dspy_full_program_adapter/full_program_adapter.py`
+**Location**: `../gepa_ex/gepa/src/gepa/adapters/dspy_full_program_adapter/full_program_adapter.py`
 
 **Purpose**: Optimize entire DSPy program code (not just instructions).
 
@@ -379,7 +379,7 @@ Uses custom `DSPyProgramProposalSignature` for code generation.
 
 **DSPyProgramProposalSignature Details**:
 
-Located in `/home/home/p/g/n/gepa_ex/gepa/src/gepa/adapters/dspy_full_program_adapter/dspy_program_proposal_signature.py`
+Located in `../gepa_ex/gepa/src/gepa/adapters/dspy_full_program_adapter/dspy_program_proposal_signature.py`
 
 **Prompt Template Highlights**:
 - Comprehensive DSPy tutorial including Signatures, Modules, built-in types
@@ -418,7 +418,7 @@ Extracts code from triple backtick blocks, handling various edge cases.
 
 ### 4. AnyMathsAdapter
 
-**Location**: `/home/home/p/g/n/gepa_ex/gepa/src/gepa/adapters/anymaths_adapter/anymaths_adapter.py`
+**Location**: `../gepa_ex/gepa/src/gepa/adapters/anymaths_adapter/anymaths_adapter.py`
 
 **Purpose**: Mathematical word problem solving with structured outputs.
 
@@ -506,7 +506,7 @@ def __init__(
 
 ### 5. TerminalBenchAdapter (TerminusAdapter)
 
-**Location**: `/home/home/p/g/n/gepa_ex/gepa/src/gepa/adapters/terminal_bench_adapter/terminal_bench_adapter.py`
+**Location**: `../gepa_ex/gepa/src/gepa/adapters/terminal_bench_adapter/terminal_bench_adapter.py`
 
 **Purpose**: Optimize agents for terminal-based tasks using Terminal-Bench.
 

@@ -20,7 +20,7 @@ All strategies follow the Protocol pattern in Python, enabling polymorphism with
 
 ## 1. Batch Sampling Strategy
 
-**File:** `/home/home/p/g/n/gepa_ex/gepa/src/gepa/strategies/batch_sampler.py`
+**File:** `../gepa_ex/gepa/src/gepa/strategies/batch_sampler.py`
 
 ### Purpose
 
@@ -122,7 +122,7 @@ end
 
 ## 2. Candidate Selection Strategy
 
-**File:** `/home/home/p/g/n/gepa_ex/gepa/src/gepa/strategies/candidate_selector.py`
+**File:** `../gepa_ex/gepa/src/gepa/strategies/candidate_selector.py`
 
 ### Purpose
 
@@ -258,7 +258,7 @@ end
 
 ## 3. Pareto Optimization Concepts
 
-**File:** `/home/home/p/g/n/gepa_ex/gepa/src/gepa/gepa_utils.py`
+**File:** `../gepa_ex/gepa/src/gepa/gepa_utils.py`
 
 ### Core Functions
 
@@ -427,7 +427,7 @@ end
 
 ## 4. Component Selection Strategy
 
-**File:** `/home/home/p/g/n/gepa_ex/gepa/src/gepa/strategies/component_selector.py`
+**File:** `../gepa_ex/gepa/src/gepa/strategies/component_selector.py`
 
 ### Purpose
 
@@ -592,7 +592,7 @@ end
 
 ## 5. Evaluation Policy Strategy
 
-**File:** `/home/home/p/g/n/gepa_ex/gepa/src/gepa/strategies/eval_policy.py`
+**File:** `../gepa_ex/gepa/src/gepa/strategies/eval_policy.py`
 
 ### Purpose
 
@@ -793,7 +793,7 @@ end
 
 ## 6. Instruction Proposal Strategy
 
-**File:** `/home/home/p/g/n/gepa_ex/gepa/src/gepa/strategies/instruction_proposal.py`
+**File:** `../gepa_ex/gepa/src/gepa/strategies/instruction_proposal.py`
 
 ### Purpose
 
